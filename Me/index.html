@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Target Hero Limousine &amp; Car Rental Cairo | Book Now 24/7</title>
+  <meta name="description" content="New Target Hero Limousine — luxury limousine services, Cairo &amp; Sphinx Airport transfers, inter-city travel, coastal tourism &amp; self-drive car rental from Sheikh Zayed, Egypt.">
+  <link rel="icon" href="Img/Logo/cropped-Hero-limousine-logo-768x303.webp" type="image/webp">
+
+  <!-- Google Fonts: Montserrat, Plus Jakarta Sans, IBM Plex Sans Arabic, Almendra SC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Almendra+SC&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Montserrat:wght@500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- External Icons: Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="css/styles.css?v=25">
+</head>
+<body>
+  <!-- Luxury Splash Intro (10-Second Welcome) -->
+  <div class="splash-screen" id="splash-screen" aria-hidden="true">
+    <div class="splash-inner">
+      <div style="position:relative">
+        <div class="splash-glow"></div>
+        <img
+          src="Img/Logo/cropped-Hero-limousine-logo-768x303.webp"
+          alt="New Target Hero Limousine &amp; Car Rental"
+          class="splash-logo"
+          width="320"
+          height="126"
+        >
+      </div>
+      <p class="splash-brand" data-i18n="splashBrand">Hero Limousine</p>
+      <div class="splash-est" data-i18n="splashTagline">Your Journey Begins in Comfort</div>
+    </div>
+  </div>
+
+  <!-- Fixed Header & Mobile Drawer -->
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <img
+          src="Img/Hero/hero.webp"
+          alt="Luxury black SUV overlooking Cairo Tower at night"
+          class="hero-bg-img"
+          fetchpriority="high"
+          width="1920"
+          height="1080"
+        >
+        <div class="hero-overlay"></div>
+        <div class="hero-bottom-fade"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span data-i18n="heroEyebrow">Sheikh Zayed · Cairo &amp; All Egypt</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n-html="heroTitleHtml">
+            New Target <span class="text-gold">Hero</span> Limousine &amp; <span class="text-gold">Car Rental</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="heroSub">
+            Professional car rental &amp; VIP limousine solutions across Egypt — modern 2026–2027 sedans &amp; family SUVs, Cairo &amp; Sphinx Airport transfers, coastal trips, and doorstep delivery.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="book.html" class="btn-gold">
+              <span data-i18n="heroCtaPrimary">Book Now</span>
+              <i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i>
+            </a>
+            <a href="fleet.html" class="btn-ghost">
+              <i class="fa-regular fa-circle-play" aria-hidden="true"></i>
+              <span data-i18n="heroCtaSecondary">View Fleet</span>
+            </a>
+          </div>
+
+          <div class="hero-badges">
+            <div class="hero-badge-item">
+              <div class="hero-badge-bar" aria-hidden="true"></div>
+              <div>
+                <div class="hero-badge-top" data-i18n="heroBadge1Top">24 / 7</div>
+                <div class="hero-badge-sub" data-i18n="heroBadge1Sub">Bookings &amp; Emergencies</div>
+              </div>
+            </div>
+            <div class="hero-badge-item">
+              <div class="hero-badge-bar" aria-hidden="true"></div>
+              <div>
+                <div class="hero-badge-top" data-i18n="heroBadge2Top">Sheikh Zayed</div>
+                <div class="hero-badge-sub" data-i18n="heroBadge2Sub">Al-Karma Mall 4</div>
+              </div>
+            </div>
+            <div class="hero-badge-item">
+              <div class="hero-badge-bar" aria-hidden="true"></div>
+              <div>
+                <div class="hero-badge-top" data-i18n="heroBadge3Top">Door-to-Door</div>
+                <div class="hero-badge-sub" data-i18n="heroBadge3Sub">All Egypt Airports</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating Search Bar ("Find Your Perfect Car") -->
+    <div class="container search-bar-wrap">
+      <search class="search-card" aria-labelledby="home-search-heading">
+        <div class="search-card-header">
+          <span id="home-search-heading" data-i18n="searchTitle">Find Your Perfect Car or Limousine</span>
+        </div>
+
+        <form action="fleet.html" method="GET">
+          <input type="hidden" name="category" id="search-category-input" value="all">
+
+          <div class="search-grid">
+            <!-- Pickup Location -->
+            <div class="search-field-group">
+              <label for="home-pickup-location" class="field-label" data-i18n="searchLocLabel">Pickup Location</label>
+              <div class="location-box">
+                <div class="location-input-row">
+                  <i class="fa-solid fa-location-dot input-icon" aria-hidden="true"></i>
+                  <input
+                    type="text"
+                    id="home-pickup-location"
+                    name="location"
+                    autocomplete="street-address"
+                    placeholder="e.g. Sheikh Zayed, Sphinx Airport, Cairo Airport..."
+                    data-i18n-placeholder="searchLocPlaceholder"
+                  >
+                </div>
+                <button type="button" class="locate-me-btn" id="home-locate-btn">
+                  <i class="fa-solid fa-crosshairs" aria-hidden="true"></i>
+                  <span data-i18n="useMyLoc">Use My Location</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Rental Period -->
+            <div class="search-field-group">
+              <span class="field-label" data-i18n="searchPeriodLabel">Rental Period</span>
+              <div class="date-pair-box">
+                <div class="date-cell">
+                  <label for="home-pickup-date" data-i18n="pickupDate">Pickup Date</label>
+                  <input type="date" id="home-pickup-date" name="pickup">
+                </div>
+                <div class="date-divider" aria-hidden="true"></div>
+                <div class="date-cell">
+                  <label for="home-return-date" data-i18n="returnDate">Return Date</label>
+                  <input type="date" id="home-return-date" name="return">
+                </div>
+              </div>
+            </div>
+
+            <!-- Car Category -->
+            <div class="search-field-group">
+              <span class="field-label" data-i18n="searchCatLabel">Car Category</span>
+              <div class="category-pills" role="group" aria-label="Car Category">
+                <button type="button" class="cat-pill is-active" data-search-cat="all" data-i18n="catAll">All Categories</button>
+                <button type="button" class="cat-pill" data-search-cat="luxury" data-i18n="catLuxury">Luxury SUV</button>
+                <button type="button" class="cat-pill" data-search-cat="suv" data-i18n="catSuv">Family SUV</button>
+                <button type="button" class="cat-pill" data-search-cat="economy" data-i18n="catEconomy">Sedan / Economy</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="search-footer">
+            <div class="min-rental-note">
+              <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+              <span data-i18n="minRental">Flexible daily rental (choose any number of days) or discounted monthly packages · Limousine available 24/7.</span>
+            </div>
+            <button type="submit" class="btn-gold" style="border-radius:var(--radius-sm);padding:0.8rem 1.75rem">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <span data-i18n="searchBtn">Search Cars</span>
+            </button>
+          </div>
+        </form>
+      </search>
+    </div>
+
+    <!-- Stats Strip -->
+    <section class="stats-section" aria-label="Company Statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-number" dir="ltr" data-count-to="11" data-count-suffix="">11</div>
+            <div class="stat-label" data-i18n="stat1Label">Modern Fleet Models</div>
+            <div class="stat-bar" aria-hidden="true"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" dir="ltr" data-count-to="9" data-count-suffix="">9</div>
+            <div class="stat-label" data-i18n="stat2Label">Experienced Captains</div>
+            <div class="stat-bar" aria-hidden="true"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" dir="ltr" data-count-to="370" data-count-suffix="+">370+</div>
+            <div class="stat-label" data-i18n="stat3Label">Happy Clients</div>
+            <div class="stat-bar" aria-hidden="true"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" dir="ltr" data-count-to="1500" data-count-suffix="+">1500+</div>
+            <div class="stat-label" data-i18n="stat4Label">Completed Trips</div>
+            <div class="stat-bar" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Luxury Automotive Marquee Ribbon -->
+    <div class="luxury-marquee" aria-hidden="true">
+      <div class="luxury-marquee-track">
+        <span class="marquee-chip"><i class="fa-solid fa-crown"></i> JETOUR T2 2027 FLAGSHIP</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-plane-arrival"></i> CAIRO &amp; SPHINX AIRPORT TRANSFERS</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-shield-halved"></i> PERIODIC MAINTENANCE &amp; SAFETY</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-bolt"></i> KIA SPORTAGE TURBO</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-user-tie"></i> PROFESSIONAL CAPTAINS 24/7</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-house-chimney"></i> SHEIKH ZAYED &amp; DOORSTEP DELIVERY</span>
+        <span class="marquee-dot"></span>
+        <!-- Duplicated seamless half for infinite loop -->
+        <span class="marquee-chip"><i class="fa-solid fa-crown"></i> JETOUR T2 2027 FLAGSHIP</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-plane-arrival"></i> CAIRO &amp; SPHINX AIRPORT TRANSFERS</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-shield-halved"></i> PERIODIC MAINTENANCE &amp; SAFETY</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-bolt"></i> KIA SPORTAGE TURBO</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-user-tie"></i> PROFESSIONAL CAPTAINS 24/7</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-house-chimney"></i> SHEIKH ZAYED &amp; DOORSTEP DELIVERY</span>
+        <span class="marquee-dot"></span>
+      </div>
+    </div>
+
+    <!-- Featured Fleet Showcase -->
+    <section class="section-block">
+      <div class="container">
+        <div class="eyebrow">
+          <span data-i18n="fleetEyebrow">Our Collection</span>
+        </div>
+        <div class="section-head-row">
+          <h2 class="section-title" data-i18n="fleetHeading">Our Fleet</h2>
+          <a href="fleet.html" class="link-arrow">
+            <span data-i18n="viewAllFleet">View All Inventory</span>
+            <i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="fleet-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter fleet by category">
+            <button type="button" class="filter-tab is-active" data-home-tab="all" data-i18n="tabAll">All</button>
+            <button type="button" class="filter-tab" data-home-tab="luxury" data-i18n="tabLuxury">Luxury</button>
+            <button type="button" class="filter-tab" data-home-tab="suv" data-i18n="tabSuv">SUV</button>
+            <button type="button" class="filter-tab" data-home-tab="economy" data-i18n="tabEconomy">Economy</button>
+          </div>
+        </div>
+
+        <div class="fleet-grid" id="home-fleet-grid"></div>
+      </div>
+    </section>
+
+    <!-- What We Offer / Services -->
+    <section class="section-block bg-alt">
+      <div class="container">
+        <div class="eyebrow">
+          <span data-i18n="servicesEyebrow">Experience Excellence</span>
+        </div>
+        <div class="section-head-row">
+          <div>
+            <h2 class="section-title" data-i18n="servicesHeading">What We Offer</h2>
+            <p style="color:var(--text-muted);margin-block-start:0.65rem;max-inline-size:38rem" data-i18n="servicesSub">
+              Comprehensive car rental, airport limousine, and chauffeur services across Greater Cairo and Egypt.
+            </p>
+          </div>
+          <a href="services.html" class="link-arrow">
+            <span data-i18n="navServices">Services</span>
+            <i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="services-showcase-grid" id="home-service-photos"></div>
+        <div class="services-grid" id="home-services-grid"></div>
+
+        <div class="districts-note">
+          Looking for fast doorstep delivery or limousine transfers? We serve
+          <a href="services.html">Sheikh Zayed &amp; 6th of October</a>,
+          <a href="services.html">Sphinx International Airport</a>,
+          <a href="services.html">Cairo International Airport 24/7</a>,
+          <a href="services.html">North Coast &amp; Marsa Matrouh</a>, and
+          <a href="services.html">Hurghada, Sharm El-Sheikh &amp; All Governorates</a>.
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="google-reviews">
+      <div class="container">
+        <div class="reviews-header">
+          <div>
+            <div class="eyebrow">
+              <span data-i18n="reviewsEyebrow">Client Reviews</span>
+            </div>
+            <h2 class="section-title" style="font-size:clamp(1.85rem,3.2vw,2.75rem)" data-i18n="reviewsHeading">
+              What Our Clients Say
+            </h2>
+          </div>
+
+          <div class="google-brand-badge">
+            <span class="google-g-logo" id="google-header-logo" aria-hidden="true"></span>
+            <div>
+              <div style="display:flex;align-items:center;gap:0.55rem">
+                <span style="font-weight:700;font-size:1.05rem;letter-spacing:-0.01em;color:#ffffff">Google</span>
+                <span class="rating-score">4.9</span>
+                <div class="rating-stars" aria-hidden="true">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+              <div style="font-size:0.74rem;color:var(--text-muted);margin-block-start:0.2rem" data-i18n="reviewsCount">
+                370+ happy clients &amp; verified reviews
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-carousel-wrap">
+          <ul
+            class="reviews-scroller"
+            id="home-reviews-scroller"
+            tabindex="0"
+            aria-label="Verified Google customer reviews slider"
+          ></ul>
+
+          <div class="reviews-controls-bar">
+            <div class="carousel-dots" id="reviews-carousel-dots" role="group" aria-label="Review slides"></div>
+            <div class="carousel-nav-btns">
+              <button type="button" class="carousel-btn" id="reviews-prev-btn" aria-label="Previous review">
+                <i class="fa-solid fa-chevron-left rtl-flip" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-btn" id="reviews-next-btn" aria-label="Next review">
+                <i class="fa-solid fa-chevron-right rtl-flip" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="section-block" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div>
+            <div class="eyebrow">
+              <span data-i18n="faqEyebrow">Got Questions?</span>
+            </div>
+            <h2 class="section-title" style="font-size:clamp(2rem,3.5vw,3rem);margin-block-end:1rem" data-i18n="faqHeading">
+              Frequently Asked Questions
+            </h2>
+            <p style="color:var(--text-muted);margin-block-end:1.75rem" data-i18n="faqSub">
+              Everything you need to know about booking self-drive rentals or chauffeur limousine trips with New Target Hero Limousine.
+            </p>
+            <a href="contact.html" class="btn-gold-outline">
+              <span data-i18n="navContact">Contact Us</span>
+            </a>
+          </div>
+
+          <div class="faq-list" id="home-faq-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Reviews (Official Google Badge + Animated Moving Carousel Slider) -->
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+      <div class="container">
+        <div class="eyebrow" style="justify-content:center">
+          <span data-i18n="ctaEyebrow">Book Rental / Limousine</span>
+        </div>
+        <h2 data-i18n="ctaHeading">Need a reservation or price quote?</h2>
+        <p data-i18n="ctaSub">
+          Book online in minutes or call / WhatsApp 01115010501 anytime — we are ready 24/7 across Cairo, Sheikh Zayed &amp; all Egypt.
+        </p>
+        <div class="cta-actions">
+          <a href="book.html" class="btn-gold">
+            <span data-i18n="ctaBookBtn">Booking Request</span>
+            <i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/201115010501" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            <i class="fa-brands fa-whatsapp" style="font-size:1.2rem" aria-hidden="true"></i>
+            <span data-i18n="ctaWaBtn">WhatsApp 01115010501</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js?v=25"></script>
+  <script src="js/app.js?v=25"></script>
+</body>
+</html>
