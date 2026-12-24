@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a Quote &amp; Book Now | New Target Hero Limousine Cairo</title>
+  <meta name="description" content="Book your rental car or airport chauffeur in Cairo online. Live EGP daily &amp; monthly rate calculator and instant 24/7 confirmation.">
+  <link rel="icon" href="Img/Logo/cropped-Hero-limousine-logo-768x303.webp" type="image/webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Montserrat:wght@500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/styles.css?v=25">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero" style="padding-block-end:2.25rem">
+      <div class="container-narrow">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <span>›</span>
+          <span class="text-gold" data-i18n="navBook">Book Now</span>
+        </nav>
+        <div class="eyebrow"><span>Instant Online Reservation</span></div>
+        <h1>Request a Quote</h1>
+        <p>
+          Tell us your vehicle and trip details — our live calculator estimates your EGP rate and our 24/7 team confirms your booking right away.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container-narrow">
+        <!-- Live Selected Vehicle & Price Estimator Banner -->
+        <div id="quote-live-banner" class="quote-summary-banner" aria-live="polite" hidden></div>
+
+        <form id="booking-quote-form" action="#" method="POST" novalidate style="display:flex;flex-direction:column;gap:1.75rem">
+          <!-- Section 1: Vehicle & Trip -->
+          <section class="form-card" aria-labelledby="sec-vehicle-trip">
+            <h2 class="form-section-title" id="sec-vehicle-trip">
+              <i class="fa-solid fa-car-side" aria-hidden="true"></i>
+              <span>Vehicle &amp; Trip</span>
+            </h2>
+
+            <div class="form-group">
+              <label for="book-vehicle-select">Select Vehicle <span class="req-star" aria-hidden="true">*</span></label>
+              <select id="book-vehicle-select" name="vehicle" class="form-control" required></select>
+            </div>
+
+            <div class="form-group">
+              <label for="book-pickup-location">Pickup Location <span class="req-star" aria-hidden="true">*</span></label>
+              <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+                <input
+                  type="text"
+                  id="book-pickup-location"
+                  name="pickup_location"
+                  class="form-control"
+                  style="flex:1;min-inline-size:220px"
+                  autocomplete="street-address"
+                  placeholder="e.g. Sheikh Zayed, Sphinx Airport, Cairo Airport Terminal 3..."
+                  required
+                >
+                <button type="button" id="book-locate-btn" class="btn-ghost" style="padding:0.65rem 1.1rem">
+                  <i class="fa-solid fa-crosshairs" aria-hidden="true"></i>
+                  <span data-i18n="useMyLoc">Use My Location</span>
+                </button>
+              </div>
+              <label class="checkbox-row" for="same-as-pickup">
+                <input type="checkbox" id="same-as-pickup" name="same_as_pickup" checked>
+                <span>Return / Drop-off at same location</span>
+              </label>
+            </div>
+
+            <div class="form-group" id="dropoff-field-wrap" hidden>
+              <label for="book-dropoff-location">Drop-off Location</label>
+              <input
+                type="text"
+                id="book-dropoff-location"
+                name="dropoff_location"
+                class="form-control"
+                placeholder="e.g. North Coast, Alexandria, Hurghada, Cairo Airport..."
+              >
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="book-pickup-date">Pickup Date <span class="req-star" aria-hidden="true">*</span></label>
+                <input type="date" id="book-pickup-date" name="pickup_date" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="book-pickup-time">Pickup Time <span class="req-star" aria-hidden="true">*</span></label>
+                <input type="time" id="book-pickup-time" name="pickup_time" class="form-control" value="10:00" required>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="book-return-date">Return Date <span class="req-star" aria-hidden="true">*</span></label>
+                <input type="date" id="book-return-date" name="return_date" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="book-return-time">Return Time <span class="req-star" aria-hidden="true">*</span></label>
+                <input type="time" id="book-return-time" name="return_time" class="form-control" value="10:00" required>
+              </div>
+            </div>
+
+            <div class="min-rental-note" style="margin-block-end:1.25rem">
+              <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+              <span data-i18n="minRental">Flexible daily rental (choose any number of days) or discounted monthly packages · Limousine available 24/7.</span>
+            </div>
+
+            <fieldset style="border:0;padding:0;margin:0">
+              <legend style="font-size:0.85rem;font-weight:600;color:var(--text-secondary);margin-block-end:0.55rem">
+                Driving Option
+              </legend>
+              <div class="radio-cards">
+                <label class="radio-card" for="mode-self">
+                  <input type="radio" id="mode-self" name="driver_mode" value="self_drive" checked>
+                  <span>
+                    <strong style="display:block;font-size:0.9rem">Self Drive</strong>
+                    <small style="color:var(--text-muted);font-size:0.75rem">Drive yourself · Full privacy</small>
+                  </span>
+                </label>
+                <label class="radio-card" for="mode-driver">
+                  <input type="radio" id="mode-driver" name="driver_mode" value="with_driver">
+                  <span>
+                    <strong style="display:block;font-size:0.9rem">With Chauffeur</strong>
+                    <small style="color:var(--text-muted);font-size:0.75rem">Licensed bilingual driver</small>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+          </section>
+
+          <!-- Section 2: Your Details -->
+          <section class="form-card" aria-labelledby="sec-your-details">
+            <h2 class="form-section-title" id="sec-your-details">
+              <i class="fa-solid fa-id-card" aria-hidden="true"></i>
+              <span>Your Details</span>
+            </h2>
+
+            <div class="form-group">
+              <label for="book-full-name">Full Name <span class="req-star" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="book-full-name"
+                name="full_name"
+                class="form-control"
+                autocomplete="name"
+                required
+                maxlength="100"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="book-phone">Phone Number <span class="req-star" aria-hidden="true">*</span></label>
+              <div class="phone-combo">
+                <label for="book-country-code" class="visually-hidden">Country code</label>
+                <select id="book-country-code" name="country_code" class="form-control">
+                  <option value="+20">🇪🇬 +20</option>
+                  <option value="+966">🇸🇦 +966</option>
+                  <option value="+971">🇦🇪 +971</option>
+                  <option value="+965">🇰🇼 +965</option>
+                  <option value="+974">🇶🇦 +974</option>
+                  <option value="+973">🇧🇭 +973</option>
+                  <option value="+968">🇴🇲 +968</option>
+                  <option value="+962">🇯🇴 +962</option>
+                  <option value="+1">🇺🇸 +1</option>
+                  <option value="+44">🇬🇧 +44</option>
+                  <option value="+49">🇩🇪 +49</option>
+                  <option value="+33">🇫🇷 +33</option>
+                </select>
+                <input
+                  type="tel"
+                  id="book-phone"
+                  name="phone"
+                  class="form-control"
+                  autocomplete="tel-national"
+                  inputmode="tel"
+                  placeholder="111 501 0501"
+                  required
+                >
+              </div>
+              <label class="checkbox-row" for="same-as-phone">
+                <input type="checkbox" id="same-as-phone" name="same_as_phone" checked>
+                <span>WhatsApp number is the same as phone</span>
+              </label>
+            </div>
+
+            <div class="form-group" id="whatsapp-field-wrap" hidden>
+              <label for="book-whatsapp">WhatsApp Number</label>
+              <input type="tel" id="book-whatsapp" name="whatsapp" class="form-control" inputmode="tel">
+            </div>
+
+            <div class="form-group">
+              <label for="book-email">Email Address (Optional)</label>
+              <input
+                type="email"
+                id="book-email"
+                name="email"
+                class="form-control"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+              >
+              <span class="field-hint">Optional — add your email to receive a written booking confirmation.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="book-notes">Special Requests / Flight Number</label>
+              <textarea
+                id="book-notes"
+                name="special_requests"
+                class="form-control"
+                placeholder="e.g. Flight MS778 arriving Terminal 3 at 18:30, child seat needed, monthly corporate invoice..."
+              ></textarea>
+            </div>
+
+            <div style="padding-block:1rem;border-block:1px solid var(--border-default);margin-block-end:1.35rem">
+              <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.15em;color:var(--text-muted);margin-block-end:0.5rem" data-i18n="acceptedPayments">
+                Accepted Payments
+              </div>
+              <div class="payment-badges">
+                <span class="pay-pill"><i class="fa-brands fa-cc-visa" style="color:#60a5fa"></i> Visa</span>
+                <span class="pay-pill"><i class="fa-brands fa-cc-mastercard" style="color:#fb923c"></i> Mastercard</span>
+                <span class="pay-pill"><i class="fa-solid fa-bolt" style="color:#a855f7"></i> InstaPay</span>
+                <span class="pay-pill"><i class="fa-solid fa-money-bill-wave" style="color:#22c55e"></i> Cash (EGP / USD)</span>
+              </div>
+              <p class="field-hint" style="margin-block-start:0.65rem">
+                Rates start from the official daily &amp; monthly EGP prices shown. Your final quote is tailored to your dates, delivery district, and chauffeur option.
+              </p>
+            </div>
+
+            <button type="submit" class="btn-gold" style="inline-size:100%;font-size:0.85rem">
+              <span>Request Quote &amp; Reserve</span>
+              <i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i>
+            </button>
+
+            <div id="booking-status" class="status-toast" role="status" aria-live="polite" hidden></div>
+          </section>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js?v=25"></script>
+  <script src="js/app.js?v=25"></script>
+</body>
+</html>
