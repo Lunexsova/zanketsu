@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نيو تارجت هيرو ليموزين | تأجير سيارات وليموزين في القاهرة</title>
+  <meta name="description" content="نيو تارجت هيرو ليموزين: ليموزين بسائق، وتوصيل المطارات، وإيجار سيارات بدون سائق من الشيخ زايد.">
+  <link rel="icon" href="Img/Logo/cropped-Hero-limousine-logo-768x303.webp" type="image/webp">
+
+  <!-- Google Fonts: Montserrat, Plus Jakarta Sans, IBM Plex Sans Arabic, Almendra SC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Almendra+SC&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Montserrat:wght@500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- External Icons: Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="css/styles.css?v=20261227">
+</head>
+<body>
+  <!-- Luxury Splash Intro (10-Second Welcome) -->
+  <div class="splash-screen" id="splash-screen" aria-hidden="true">
+    <div class="splash-inner">
+      <div style="position:relative">
+        <div class="splash-glow"></div>
+        <img src="Img/Logo/cropped-Hero-limousine-logo-768x303.webp" alt="New Target Hero Limousine &amp; Car Rental" class="splash-logo" width="320" height="126">
+      </div>
+      <p class="splash-brand" data-i18n="splashBrand">هيرو ليموزين</p>
+      <div class="splash-est" data-i18n="splashTagline">رحلتك تبدأ براحة</div>
+    </div>
+  </div>
+
+  <!-- Fixed Header & Mobile Drawer -->
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <img src="Img/Hero/hero.webp" alt="Luxury black SUV overlooking Cairo Tower at night" class="hero-bg-img" fetchpriority="high" width="1920" height="1080">
+        <div class="hero-overlay"></div>
+        <div class="hero-bottom-fade"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span data-i18n="heroEyebrow">الشيخ زايد · القاهرة وجميع أنحاء مصر</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n-html="heroTitleHtml">نيو تارجيت <span class="text-gold">هيرو ليموزين</span> وإيجار <span class="text-gold">السيارات</span></h1>
+
+          <p class="hero-subtitle" data-i18n="heroSub">شركة نقل متخصصة في خدمات إيجار السيارات والليموزين داخل مصر للأفراد والشركات — سيارات حديثة موديل السنة، كباتن خبرة، ليموزين مطار القاهرة وسفنكس، وتوصيل لحد باب البيت.</p>
+
+          <div class="hero-cta-row">
+            <a href="book.html" class="btn-gold">
+              <span data-i18n="heroCtaPrimary">طلب حجز</span>
+              <i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i>
+            </a>
+            <a href="fleet.html" class="btn-ghost">
+              <i class="fa-regular fa-circle-play" aria-hidden="true"></i>
+              <span data-i18n="heroCtaSecondary">تصفح السيارات</span>
+            </a>
+          </div>
+
+          <div class="hero-badges">
+            <div class="hero-badge-item">
+              <div class="hero-badge-bar" aria-hidden="true"></div>
+              <div>
+                <div class="hero-badge-top" data-i18n="heroBadge1Top">24 / 7</div>
+                <div class="hero-badge-sub" data-i18n="heroBadge1Sub">حجز وطوارئ طوال اليوم</div>
+              </div>
+            </div>
+            <div class="hero-badge-item">
+              <div class="hero-badge-bar" aria-hidden="true"></div>
+              <div>
+                <div class="hero-badge-top" data-i18n="heroBadge2Top">الشيخ زايد</div>
+                <div class="hero-badge-sub" data-i18n="heroBadge2Sub">مول الكرمه ٤ · مبنى C2</div>
+              </div>
+            </div>
+            <div class="hero-badge-item">
+              <div class="hero-badge-bar" aria-hidden="true"></div>
+              <div>
+                <div class="hero-badge-top" data-i18n="heroBadge3Top">لباب البيت</div>
+                <div class="hero-badge-sub" data-i18n="heroBadge3Sub">جميع مطارات ومحافظات مصر</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating Search Bar ("Find Your Perfect Car") -->
+    <div class="container search-bar-wrap">
+      <search class="search-card" aria-labelledby="home-search-heading">
+        <div class="search-card-header">
+          <span id="home-search-heading" data-i18n="searchTitle">ابحث عن سيارتك أو اطلب ليموزين</span>
+        </div>
+
+        <form action="fleet.html" method="GET">
+          <input type="hidden" name="category" id="search-category-input" value="all">
+
+          <div class="search-grid">
+            <!-- Pickup Location -->
+            <div class="search-field-group">
+              <label for="home-pickup-location" class="field-label" data-i18n="searchLocLabel">موقع الاستلام</label>
+              <div class="location-box">
+                <div class="location-input-row">
+                  <i class="fa-solid fa-location-dot input-icon" aria-hidden="true"></i>
+                  <input type="text" id="home-pickup-location" name="location" autocomplete="street-address" placeholder="مثال: الشيخ زايد، مطار سفنكس، مطار القاهرة..." data-i18n-placeholder="searchLocPlaceholder">
+                </div>
+                <button type="button" class="locate-me-btn" id="home-locate-btn">
+                  <i class="fa-solid fa-crosshairs" aria-hidden="true"></i>
+                  <span data-i18n="useMyLoc">استخدم موقعي</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Rental Period -->
+            <div class="search-field-group">
+              <span class="field-label" data-i18n="searchPeriodLabel">مدة الإيجار</span>
+              <div class="date-pair-box">
+                <div class="date-cell">
+                  <label for="home-pickup-date" data-i18n="pickupDate">تاريخ الاستلام</label>
+                  <input type="date" id="home-pickup-date" name="pickup">
+                </div>
+                <div class="date-divider" aria-hidden="true"></div>
+                <div class="date-cell">
+                  <label for="home-return-date" data-i18n="returnDate">تاريخ الإعادة</label>
+                  <input type="date" id="home-return-date" name="return">
+                </div>
+              </div>
+            </div>
+
+            <!-- Car Category -->
+            <div class="search-field-group">
+              <span class="field-label" data-i18n="searchCatLabel">فئة السيارة</span>
+              <div class="category-pills" role="group" aria-label="Car Category">
+                <button type="button" class="cat-pill is-active" data-search-cat="all" data-i18n="catAll">جميع الفئات</button>
+                <button type="button" class="cat-pill" data-search-cat="luxury" data-i18n="catLuxury">فاخرة SUV</button>
+                <button type="button" class="cat-pill" data-search-cat="suv" data-i18n="catSuv">عائلية SUV</button>
+                <button type="button" class="cat-pill" data-search-cat="economy" data-i18n="catEconomy">سيدان اقتصادية</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="search-footer">
+            <div class="min-rental-note">
+              <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+              <span data-i18n="minRental">إيجار يومي مرن (اختر عدد الأيام التي تريدها) أو باقات شهرية مخفضة · خدمات الليموزين متاحة ٢٤/٧.</span>
+            </div>
+            <button type="submit" class="btn-gold" style="border-radius:var(--radius-sm);padding:0.8rem 1.75rem">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <span data-i18n="searchBtn">ابحث عن سيارات</span>
+            </button>
+          </div>
+        </form>
+      </search>
+    </div>
+
+    <!-- Stats Strip -->
+    <section class="stats-section" aria-label="Company Statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-number" dir="ltr" data-count-to="11" data-count-suffix="">11</div>
+            <div class="stat-label" data-i18n="stat1Label">موديلات السيارات الحديثة</div>
+            <div class="stat-bar" aria-hidden="true"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" dir="ltr" data-count-to="9" data-count-suffix="">9</div>
+            <div class="stat-label" data-i18n="stat2Label">كباتن خبرة محترفون</div>
+            <div class="stat-bar" aria-hidden="true"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" dir="ltr" data-count-to="370" data-count-suffix="+">370+</div>
+            <div class="stat-label" data-i18n="stat3Label">عميل سعيد</div>
+            <div class="stat-bar" aria-hidden="true"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" dir="ltr" data-count-to="1500" data-count-suffix="+">1500+</div>
+            <div class="stat-label" data-i18n="stat4Label">رحلة ناجحة</div>
+            <div class="stat-bar" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Luxury Automotive Marquee Ribbon -->
+    <div class="luxury-marquee" aria-hidden="true">
+      <div class="luxury-marquee-track">
+        <span class="marquee-chip"><i class="fa-solid fa-crown"></i> جيتور T2 موديل 2027</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-plane-arrival"></i> توصيل مطاري القاهرة وسفنكس</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-shield-halved"></i> صيانة دورية وأمان</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-bolt"></i> كيا سبورتاج تيربو</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-user-tie"></i> كباتن محترفون 24/7</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-house-chimney"></i> الشيخ زايد وتوصيل حتى الباب</span>
+        <span class="marquee-dot"></span>
+        <!-- Duplicated seamless half for infinite loop -->
+        <span class="marquee-chip"><i class="fa-solid fa-crown"></i> جيتور T2 موديل 2027</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-plane-arrival"></i> توصيل مطاري القاهرة وسفنكس</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-shield-halved"></i> صيانة دورية وأمان</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-bolt"></i> كيا سبورتاج تيربو</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-user-tie"></i> كباتن محترفون 24/7</span>
+        <span class="marquee-dot"></span>
+        <span class="marquee-chip"><i class="fa-solid fa-house-chimney"></i> الشيخ زايد وتوصيل حتى الباب</span>
+        <span class="marquee-dot"></span>
+      </div>
+    </div>
+
+    <!-- Featured Fleet Showcase -->
+    <section class="section-block">
+      <div class="container">
+        <div class="eyebrow">
+          <span data-i18n="fleetEyebrow">سيارات موديل السنة</span>
+        </div>
+        <div class="section-head-row">
+          <h2 class="section-title" data-i18n="fleetHeading">سيارات إيجار وليموزين</h2>
+          <a href="fleet.html" class="link-arrow">
+            <span data-i18n="viewAllFleet">عرض جميع السيارات</span>
+            <i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="fleet-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter fleet by category">
+            <button type="button" class="filter-tab is-active" data-home-tab="all" data-i18n="tabAll">الكل</button>
+            <button type="button" class="filter-tab" data-home-tab="luxury" data-i18n="tabLuxury">فاخرة</button>
+            <button type="button" class="filter-tab" data-home-tab="suv" data-i18n="tabSuv">عائلية SUV</button>
+            <button type="button" class="filter-tab" data-home-tab="economy" data-i18n="tabEconomy">سيدان اقتصادية</button>
+          </div>
+        </div>
+
+        <div class="fleet-grid" id="home-fleet-grid"></div>
+      </div>
+    </section>
+
+    <!-- What We Offer / Services -->
+    <section class="section-block bg-alt">
+      <div class="container">
+        <div class="eyebrow">
+          <span data-i18n="servicesEyebrow">خدمات تليق بك</span>
+        </div>
+        <div class="section-head-row">
+          <div>
+            <h2 class="section-title" data-i18n="servicesHeading">ليه تختار نيو تارجيت هيرو ليموزين؟</h2>
+            <p style="color:var(--text-muted);margin-block-start:0.65rem;max-inline-size:38rem" data-i18n="servicesSub">مجموعة واسعة من خدمات إيجار السيارات وتوصيلها لحد باب البيت، وليموزين المطار (القاهرة – سفنكس – وجميع مطارات مصر)، وسفر المحافظات والرحلات السياحية.</p>
+          </div>
+          <a href="services.html" class="link-arrow">
+            <span data-i18n="navServices">الخدمات</span>
+            <i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="services-showcase-grid" id="home-service-photos"></div>
+        <div class="services-grid" id="home-services-grid"></div>
+
+        <div class="districts-note">
+          تبحث عن توصيل سريع أو ليموزين؟ نخدم
+          <a href="services.html">الشيخ زايد و6 أكتوبر</a>,
+          <a href="services.html">مطار سفنكس الدولي</a>,
+          <a href="services.html">مطار القاهرة الدولي 24/7</a>,
+          <a href="services.html">الساحل الشمالي ومرسى مطروح</a>، و
+          <a href="services.html">الغردقة وشرم الشيخ وكل المحافظات</a>.
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="google-reviews" aria-roledescription="carousel" aria-label="آراء العملاء على جوجل">
+      <div class="container">
+        <div class="reviews-header">
+          <div>
+            <div class="eyebrow">
+              <span data-i18n="reviewsEyebrow">آراء العملاء</span>
+            </div>
+            <h2 class="section-title" style="font-size:clamp(1.85rem,3.2vw,2.75rem)" data-i18n="reviewsHeading">ماذا يقول عملاؤنا</h2>
+          </div>
+
+          <div class="google-brand-badge">
+            <div class="google-g-logo" id="google-header-logo" aria-hidden="true"></div>
+            <div class="google-brand-body">
+              <div class="google-brand-top">
+                <span class="google-brand-name">Google</span>
+                <span class="rating-score" aria-label="التقييم 5.0 من 5">5.0</span>
+                <div class="rating-stars" aria-hidden="true">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+              <p class="google-brand-count" data-i18n="reviewsCount">+٣٧٠ عميل سعيد وتقييم موثق</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-carousel-wrap">
+          <ul class="reviews-scroller" id="home-reviews-scroller" tabindex="0" role="group" aria-label="شرائح آراء العملاء"></ul>
+          <p class="visually-hidden" id="reviews-carousel-status" role="status" aria-live="polite"></p>
+
+          <div class="reviews-controls-bar">
+            <div class="carousel-dots" id="reviews-carousel-dots" role="group" aria-label="اختيار تقييم"></div>
+            <div class="carousel-nav-btns">
+              <button type="button" class="carousel-btn" id="reviews-prev-btn" aria-label="التقييم السابق">
+                <i class="fa-solid fa-chevron-left rtl-flip" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-btn" id="reviews-next-btn" aria-label="التقييم التالي">
+                <i class="fa-solid fa-chevron-right rtl-flip" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="section-block" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div>
+            <div class="eyebrow">
+              <span data-i18n="faqEyebrow">لديك استفسار؟</span>
+            </div>
+            <h2 class="section-title" style="font-size:clamp(2rem,3.5vw,3rem);margin-block-end:1rem" data-i18n="faqHeading">الأسئلة الشائعة</h2>
+            <p style="color:var(--text-muted);margin-block-end:1.75rem" data-i18n="faqSub">كل ما تحتاج معرفته عن إيجار السيارات بدون سائق وخدمات الليموزين مع نيو تارجيت هيرو ليموزين.</p>
+            <a href="contact.html" class="btn-gold-outline">
+              <span data-i18n="navContact">تواصل معنا</span>
+            </a>
+          </div>
+
+          <div class="faq-list" id="home-faq-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Reviews (Official Google Badge + Animated Moving Carousel Slider) -->
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+      <div class="container">
+        <div class="eyebrow" style="justify-content:center">
+          <span data-i18n="ctaEyebrow">ليموزين</span>
+        </div>
+        <h2 data-i18n="ctaHeading">لطلب حجز أو لمعرفة الأسعار؟</h2>
+        <p data-i18n="ctaSub">احجز أونلاين في دقائق أو اتصل الآن على 01115010501 — متاحون ٢٤/٧ في الشيخ زايد والقاهرة وجميع أنحاء مصر.</p>
+        <div class="cta-actions">
+          <a href="book.html" class="btn-gold">
+            <span data-i18n="ctaBookBtn">طلب حجز</span>
+            <i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/201115010501" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            <i class="fa-brands fa-whatsapp" style="font-size:1.2rem" aria-hidden="true"></i>
+            <span data-i18n="ctaWaBtn">واتساب 01115010501</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+
+
+</body></html>
